@@ -58,7 +58,7 @@
             status = "disabled";
         };
 
-        ufs: ufshc@1d84000 {
+        ufshc: ufshc@1d84000 {
             compatible = "qcom,ufshc";
             unixnu,adt-name = "ufshc";
             reg = <0 0x1d84000 0 0x3000>, <0 0x1d88000 0 0x18000>,
@@ -69,7 +69,7 @@
             status = "disabled";
         };
 
-        ufsphy: phy@1d80000 {
+        ufsphy_mem: phy@1d80000 {
             compatible = "qcom,ufs-phy-qmp-v4-canoe";
             unixnu,adt-name = "ufsphy";
             reg = <0 0x1d80000 0 0x2000>;
