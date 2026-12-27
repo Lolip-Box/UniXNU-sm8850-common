@@ -55,7 +55,7 @@
             unixnu,adt-name = "apps-smmu";
             reg = <0 0x15000000 0 0x100000>;
             #iommu-cells = <2>;
-            status = "disabled";
+            status = "okay";
         };
 
         ufshc: ufshc@1d84000 {
